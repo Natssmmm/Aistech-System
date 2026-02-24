@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - Ferrys Restobar</title>
+    <link rel="stylesheet" href="../assets/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="kiosk-container" style="background: url('../assets/ads/promo.jpg'); background-size: cover; background-position: center;">
+        <div class="container">
+            <div class="welcome-section text-center">
+                <div class="mb-4">
+                    <span style="font-size: 4rem;">🎉</span>
+                </div>
+
+                <h1 class="welcome-title">Thank You!</h1>
+                <h3 class="mb-4">Your order has been placed successfully</h3>
+
+                <div class="alert alert-success mb-4">
+                    <h5>ORDER CONFIRMATION</h5>
+                    <p>YOUR DELICIOUS MEAL IS bEING PREAPARE WITH CARE.</p>
+                    <p>FOR dINE-IN ORDERS, PLEASE WAIT AT YOUR SELECTED TABLE.</p>
+                    <p>FOR tAKE-OUT ORDERS, PLEASE WAIT FOR YOUR ORDER NUMBER TO BE CALLED.</p>
+                </div>
+
+                <div class="text-center">
+                    <button class="btn btn-primary btn-kiosk" onclick="orderAgain()">
+                        ORDER AGAIN
+                    </button>
+                </div>
+
+                <!-- Rating Section -->
+                <div class="rating-section mt-5">
+                    <h4 class="mb-4" style="color: #ffc107; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">RATE OUR SERVICES</h4>
+                    <div class="stars text-center mb-3">
+                        <span class="star" data-rating="1" onclick="selectRating(1)">★</span>
+                        <span class="star" data-rating="2" onclick="selectRating(2)">★</span>
+                        <span class="star" data-rating="3" onclick="selectRating(3)">★</span>
+                        <span class="star" data-rating="4" onclick="selectRating(4)">★</span>
+                        <span class="star" data-rating="5" onclick="selectRating(5)">★</span>
+                    </div>
+                    <div id="rating-message" class="text-center" style="color: #ffc107; font-weight: bold;"></div>
+                    <div class="text-center mt-3">
+                        <button id="submit-feedback-btn" class="btn btn-warning btn-lg" onclick="submitFeedback()" style="display: none;">
+                            <i class="fas fa-paper-plane"></i> SUBMIT FEEDBACK
+                        </button>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <small class="text-white-50">WE HOPE TO SERVE YOU AGAIN SOON!</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/jquery.min.js"></script>
+    <script src="../assets/bootstrap.min.js"></script>
+    <script src="../assets/script.js"></script>
+    <script>
+        function orderAgain() {
+            window.location.href = 'welcome.html';
+        }
+
+        // Auto-redirect to welcome page after 10 seconds (only if no rating given)
+        setTimeout(() => {
+            if (!document.querySelector('.star.active')) {
+                window.location.href = 'welcome.html';
+            }
+        }, 10000);
+
+        // Add some animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.querySelector('.welcome-section');
+            container.style.animation = 'fadeInUp 1s ease-out';
+
+            // Add CSS animation
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes fadeInUp {
+                    from {
+                        opacity: 0;
+                        transform: translateY(30px);
+                    }
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+
+                .star {
+                    font-size: 3rem;
+                    color: #ddd;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    margin: 0 0.5rem;
+                }
+
+                .star:hover, .star.active {
+                    color: #ffc107;
+                    transform: scale(1.2);
+                    text-shadow: 0 0 10px rgba(255, 193, 7, 0.8);
+                }
+            `;
+            document.head.appendChild(style);
+        });
+
+        let selectedRating = 0;
+
+        function selectRating(rating) {
+            selectedRating = rating;
+
+            // Update star display
+            const stars = document.querySelectorAll('.star');
+            stars.forEach((star, index) => {
+                if (index < rating) {
+                    star.classList.add('active');
+                } else {
+                    star.classList.remove('active');
+                }
+            });
+
+            // Show selected rating message
+            const messageDiv = document.getElementById('rating-message');
+            messageDiv.textContent = `You selected ${rating} star${rating > 1 ? 's' : ''}. Click SUBMIT FEEDBACK to confirm.`;
+
+            // Show submit button
+            const submitBtn = document.getElementById('submit-feedback-btn');
+            submitBtn.style.display = 'inline-block';
+        }
+
+        function submitFeedback() {
+            if (selectedRating === 0) {
+                alert('Please select a rating first.');
+                return;
+            }
+
+            const messageDiv = document.getElementById('rating-message');
+            messageDiv.textContent = 'Submitting your feedback...';
+
+            // Disable submit button
+            const submitBtn = document.getElementById('submit-feedback-btn');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> SUBMITTING...';
+
+            // Send rating to server
+            fetch('../api/submit_feedback.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    rating: selectedRating,
+                    order_type: localStorage.getItem('orderType') || 'dine_in',
+                    customer_name: 'Anonymous Customer',
+                    comments: 'Rated via kiosk after payment'
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    messageDiv.textContent = `Thank you for rating us ${selectedRating} star${selectedRating > 1 ? 's' : ''}! Your feedback has been saved.`;
+                    submitBtn.innerHTML = '<i class="fas fa-check"></i> FEEDBACK SUBMITTED';
+                    submitBtn.classList.remove('btn-warning');
+                    submitBtn.classList.add('btn-success');
+
+                    // Auto-redirect to welcome page after 3 seconds
+                    setTimeout(() => {
+                        window.location.href = 'welcome.html';
+                    }, 3000);
+                } else {
+                    console.error('Error saving feedback:', data.error);
+                    messageDiv.textContent = 'Error saving feedback. Please try again.';
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> SUBMIT FEEDBACK';
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                messageDiv.textContent = 'Error saving feedback. Please try again.';
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> SUBMIT FEEDBACK';
+            });
+        }
+    </script>
+</body>
+</html>

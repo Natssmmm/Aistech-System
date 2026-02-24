@@ -1,0 +1,2 @@
+2025-10-17 10:16:33 - OTP Email to nathaniel052704@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 10:28:37 - OTP Email to mharcangelo01@gmail.com: ALL METHODS FAILED

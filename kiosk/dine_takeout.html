@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dine In or Take Out - Ferrys Restobar</title>
+    <link rel="stylesheet" href="../assets/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="kiosk-container">
+        <div class="container">
+            <div class="welcome-section">
+                <h2 class="mb-5 order-type-title">How would you like to enjoy your meal?</h2>
+
+                <div class="row justify-content-center">
+                    <div class="col-md-6 col-lg-5">
+                        <div class="order-type-box" onclick="selectOrderType('dine_in')">
+                            <h3>DINE IN</h3>
+                            <p>Enjoy your meal at our restaurant</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-5">
+                        <div class="order-type-box" onclick="selectOrderType('take_out')">
+                            <h3>TAKE OUT</h3>
+                            <p>Take your order to go</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-5">
+                    <button class="btn btn-success btn-back-dineout" onclick="goBack()">
+                        Back
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/jquery.min.js"></script>
+    <script src="../assets/bootstrap.min.js"></script>
+    <script src="../assets/script.js"></script>
+    <script>
+        function selectOrderType(type) {
+            // Store order type in localStorage
+            localStorage.setItem('orderType', type);
+            window.location.href = 'categories.html';
+        }
+
+        function goBack() {
+            window.location.href = 'welcome.html';
+        }
+
+        // Auto-redirect after 30 seconds of inactivity
+        let timeout;
+        function resetTimeout() {
+            clearTimeout(timeout);
+            timeout = setTimeout(() => {
+                window.location.href = 'welcome.html';
+            }, 30000);
+        }
+
+        // Reset timeout on any interaction
+        document.addEventListener('click', resetTimeout);
+        document.addEventListener('touchstart', resetTimeout);
+        document.addEventListener('keydown', resetTimeout);
+
+        // Start timeout
+        resetTimeout();
+    </script>
+</body>
+</html>

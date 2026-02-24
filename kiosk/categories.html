@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Categories - Ferrys Restobar</title>
+    <link rel="stylesheet" href="../assets/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Header -->
+            <div class="col-12 bg-primary text-white p-3">
+                <button class="btn btn-success btn-back-categories" onclick="goBack()">
+                    BACK TO MAIN MENU
+                </button>
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="d-flex align-items-center">
+                        <img src="../assets/LOGO.JPG" alt="Ferrys Restobar Logo" class="header-logo mr-3" onerror="this.src='../assets/logo.svg'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.marginLeft='0';}">
+                        <h3 class="mb-0">FERRYS RESTOBAR</h3>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <button class="btn-cart-menu" onclick="viewCart()">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span id="cart-count" class="badge badge-success">0</span>
+                            CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categories -->
+            <div class="col-12 categories-background">
+                <div class="categories-grid">
+                    <div class="category-card foods" onclick="selectCategory('foods')">
+                        <div class="category-content">
+                            <div class="category-icon">🍽️</div>
+                            <h3 class="category-title">FOODS</h3>
+                            <p>MAIN DISHES AND APPETIZERS</p>
+                        </div>
+                    </div>
+
+                    <div class="category-card drinks" onclick="selectCategory('drinks')">
+                        <div class="category-content">
+                            <div class="category-icon">🥤</div>
+                            <h3 class="category-title">DRINKS</h3>
+                            <p>BEVERAGES AND REFRESHMENT</p>
+                        </div>
+                    </div>
+
+                    <div class="category-card desserts" onclick="selectCategory('desserts')">
+                        <div class="category-content">
+                            <div class="category-icon">🍰</div>
+                            <h3 class="category-title">DESSERTS</h3>
+                            <p>SWEET TREATS AND DESSERT</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="../assets/jquery.min.js"></script>
+    <script src="../assets/bootstrap.min.js"></script>
+    <script src="../assets/script.js"></script>
+    <script>
+        function selectCategory(category) {
+            window.location.href = `menu.html?category=${category}`;
+        }
+
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+
+        function goBack() {
+            window.location.href = 'dine_takeout.html';
+        }
+
+        // Update cart display
+        function updateCartDisplay() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const cartCount = cart.reduce((total, item) => total + item.quantity, 0);
+            const cartTotal = cart.reduce((total, item) => total + (item.price * item.quantity), 0);
+
+            document.getElementById('cart-count').textContent = cartCount;
+            // Removed cart-total update as element doesn't exist in current HTML
+        }
+
+        // Update cart display on load
+        updateCartDisplay();
+
+        // Listen for cart changes
+        window.addEventListener('storage', function(e) {
+            if (e.key === 'cart') {
+                updateCartDisplay();
+            }
+        });
+
+        // Auto-redirect after 60 seconds of inactivity
+        let timeout;
+        function resetTimeout() {
+            clearTimeout(timeout);
+            timeout = setTimeout(() => {
+                window.location.href = 'welcome.html';
+            }, 60000);
+        }
+
+        // Reset timeout on any interaction
+        document.addEventListener('click', resetTimeout);
+        document.addEventListener('touchstart', resetTimeout);
+        document.addEventListener('keydown', resetTimeout);
+
+        // Start timeout
+        resetTimeout();
+    </script>
+</body>
+</html>

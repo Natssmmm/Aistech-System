@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - Ferrys Restobar</title>
+    <link rel="stylesheet" href="../assets/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="kiosk-container">
+        <div class="container">
+            <div class="welcome-section">
+                <h1 class="welcome-title">WELCOME TO</h1>
+                <h1 class="welcome-title">FERRYS RESTOBAR</h1>
+                <p class="text-center mb-5">Experience delicious food and excellent service</p>
+
+                <div class="text-center">
+                    <button class="btn btn-primary btn-kiosk" onclick="goToOrder()">
+                        ORDER NOW
+                    </button>
+                </div>
+
+                <div class="text-center mt-4">
+                    <small class="text-white-50">Touch the screen to start your order</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/jquery.min.js"></script>
+    <script src="../assets/bootstrap.min.js"></script>
+    <script src="../assets/script.js"></script>
+    <script>
+        function goToOrder() {
+            window.location.href = 'dine_takeout.html';
+        }
+
+        // Auto-redirect after 30 seconds of inactivity
+        let timeout;
+        function resetTimeout() {
+            clearTimeout(timeout);
+            timeout = setTimeout(() => {
+                window.location.reload();
+            }, 30000);
+        }
+
+        // Reset timeout on any interaction
+        document.addEventListener('click', resetTimeout);
+        document.addEventListener('touchstart', resetTimeout);
+        document.addEventListener('keydown', resetTimeout);
+
+        // Start timeout
+        resetTimeout();
+    </script>
+</body>
+</html>

@@ -1,0 +1,600 @@
+[17-Oct-2025 21:18:27 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:27 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:27 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:29 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:29 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:29 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:30 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:30 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:30 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:30 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:30 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:30 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:30 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:30 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:30 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:30 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:30 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:30 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:31 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:31 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:31 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:31 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:31 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:31 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:31 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:31 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:31 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:31 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:31 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:31 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:31 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:31 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:31 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:31 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:31 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:31 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:32 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:32 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:32 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:32 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:32 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:32 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:32 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:32 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:32 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:32 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:32 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:32 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:32 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:32 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:32 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:32 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:32 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:32 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:33 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:33 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:33 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:35 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:35 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:35 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 5, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:35 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:35 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:35 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 5, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:18:35 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:18:35 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:18:35 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:41
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(41): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 5, 'Rated via kiosk...', 'dine_in')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 41
+[17-Oct-2025 21:22:02 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:02 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:02 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:03 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:03 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:03 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:03 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:03 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:03 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:03 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:03 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:03 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:04 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:04 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:04 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:04 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:04 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:04 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:04 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:04 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:04 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:04 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:04 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:04 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:05 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:05 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:05 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:05 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:05 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:05 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:05 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:05 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:05 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:06 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:06 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:06 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:06 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:06 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:06 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:06 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:06 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:06 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:06 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:06 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:06 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:07 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:07 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:07 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:07 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:07 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:07 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:07 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:07 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:07 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:07 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:07 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:07 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:08 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:08 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:08 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:08 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:08 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:08 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:22:08 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:22:08 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:22:08 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sisss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:24:51 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:24:51 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:24:51 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:24:52 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:24:52 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:24:52 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:24:53 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:24:53 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:24:53 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:24:53 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:24:53 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:24:53 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:25:01 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:25:01 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:25:01 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:25:02 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:25:02 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:25:02 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:25:03 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:25:03 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:25:03 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:25:05 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:25:05 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:25:05 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:25:05 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:25:05 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:25:05 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:25:05 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:25:05 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:25:05 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:25:05 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:25:05 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:25:05 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:07 Europe/Berlin] Received feedback data: {"rating":3,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:07 Europe/Berlin] Processing feedback: rating=3, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:07 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 3, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:14 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:14 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:14 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:15 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:15 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:15 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:15 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:15 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:15 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:16 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:16 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:16 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:16 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:16 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:16 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:16 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:16 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:16 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:16 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:16 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:16 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:17 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:17 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:17 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:17 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:17 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:17 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:18 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:18 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:18 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:18 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:18 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:18 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:18 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:18 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:18 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:19 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:19 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:19 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:19 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:19 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:19 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:19 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:19 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:19 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:28:20 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:28:20 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:28:20 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:34:14 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:34:14 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:34:14 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 5, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:34:25 Europe/Berlin] Received feedback data: {"rating":2,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:34:25 Europe/Berlin] Processing feedback: rating=2, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:34:25 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 2, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:34:27 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:34:27 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:34:27 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:34:29 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:34:29 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:34:29 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 5, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:43:49 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:43:49 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:43:49 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 5, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:43:50 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:43:50 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:43:50 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 5, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:43:50 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:43:50 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:43:50 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 5, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:43:54 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:43:54 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:43:54 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 4, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:43:57 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:43:57 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:43:57 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 5, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:43:59 Europe/Berlin] Received feedback data: {"rating":1,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:43:59 Europe/Berlin] Processing feedback: rating=1, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:43:59 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php:42
+Stack trace:
+#0 C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php(42): mysqli_stmt->bind_param('sissss', 'Anonymous Custo...', 1, 'Rated via kiosk...', 'dine_in', 'pending')
+#1 {main}
+  thrown in C:\xampp\htdocs\AISTECH_SYSTEM\api\submit_feedback.php on line 42
+[17-Oct-2025 21:52:09 Europe/Berlin] Received feedback data: null
+[17-Oct-2025 21:52:09 Europe/Berlin] No data received in feedback submission
+[17-Oct-2025 21:52:52 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Test Customer","comments":"Test feedback from API"}
+[17-Oct-2025 21:52:52 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Test Customer
+[17-Oct-2025 21:52:52 Europe/Berlin] Feedback inserted successfully with ID: 1
+[17-Oct-2025 21:54:20 Europe/Berlin] Received feedback data: {"rating":4,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:54:20 Europe/Berlin] Processing feedback: rating=4, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:54:20 Europe/Berlin] Feedback inserted successfully with ID: 2
+[17-Oct-2025 21:56:43 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 21:56:43 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 21:56:43 Europe/Berlin] Feedback inserted successfully with ID: 3
+[17-Oct-2025 22:57:16 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 22:57:16 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 22:57:16 Europe/Berlin] Feedback inserted successfully with ID: 1
+[17-Oct-2025 23:00:05 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 23:00:05 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 23:00:05 Europe/Berlin] Feedback inserted successfully with ID: 2
+[17-Oct-2025 23:01:28 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 23:01:28 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 23:01:28 Europe/Berlin] Feedback inserted successfully with ID: 3
+[17-Oct-2025 23:01:54 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 23:01:54 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 23:01:54 Europe/Berlin] Feedback inserted successfully with ID: 4
+[17-Oct-2025 23:10:25 Europe/Berlin] Received feedback data: {"rating":5,"order_type":"dine_in","customer_name":"Anonymous Customer","comments":"Rated via kiosk after payment"}
+[17-Oct-2025 23:10:25 Europe/Berlin] Processing feedback: rating=5, order_type=dine_in, customer=Anonymous Customer
+[17-Oct-2025 23:10:25 Europe/Berlin] Feedback inserted successfully with ID: 5

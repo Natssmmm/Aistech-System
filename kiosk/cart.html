@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Ferrys Restobar</title>
+    <link rel="stylesheet" href="../assets/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Header -->
+            <div class="col-12 header-black-yellow p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h3 class="mb-0">FERRYS RESTOBAR - YOUR CART</h3>
+                    <button class="btn btn-light btn-sm" onclick="continueShopping()">
+                        CONTINUE SHOPPING
+                    </button>
+                </div>
+            </div>
+
+            <!-- Cart Items -->
+            <div class="col-12">
+                <div class="cart-background">
+                    <div class="cart-container">
+                    <div id="cart-items">
+                        <!-- Cart items will be loaded here -->
+                    </div>
+
+                    <div id="empty-cart" class="text-center py-5" style="display: none;">
+                        <h4>Your cart is empty</h4>
+                        <p>Add some delicious items to get started!</p>
+                        <button class="btn btn-primary" onclick="continueShopping()">Browse Menu</button>
+                    </div>
+                </div>
+                    </div>
+
+            <!-- Cart Total and Checkout -->
+            <div class="col-12 cart-footer-black p-3" id="cart-footer" style="display: none;">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h4>Total: <span id="cart-total">₱0.00</span></h4>
+                    </div>
+                    <div class="col-md-6 text-right">
+                        <button class="btn btn-success btn-lg" onclick="proceedToCheckout()">
+                            Proceed to Checkout
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="col-12 text-center p-3">
+                <button class="btn btn-success btn-cart-back" onclick="goBack()">
+                    <i class="fas fa-arrow-left"></i> Back
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/jquery.min.js"></script>
+    <script src="../assets/bootstrap.min.js"></script>
+    <script src="../assets/script.js"></script>
+    <script>
+        // Initialize cart display
+        updateCartDisplay();
+
+        function updateCartDisplay() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const cartItemsContainer = document.getElementById('cart-items');
+            const emptyCart = document.getElementById('empty-cart');
+            const cartFooter = document.getElementById('cart-footer');
+            const cartTotal = document.getElementById('cart-total');
+
+            cartItemsContainer.innerHTML = '';
+
+            if (cart.length === 0) {
+                emptyCart.style.display = 'block';
+                cartFooter.style.display = 'none';
+                return;
+            }
+
+            emptyCart.style.display = 'none';
+            cartFooter.style.display = 'block';
+
+            let total = 0;
+
+            cart.forEach((item, index) => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+
+                const itemElement = document.createElement('div');
+                itemElement.className = 'cart-item';
+                itemElement.innerHTML = `
+                    <img src="${item.image ? '../' + item.image : 'placeholder.jpg'}" alt="${item.name}" class="cart-item-image">
+                    <div class="cart-item-details">
+                        <div class="cart-item-title">${item.name} ${item.size !== 'regular' ? '(' + item.size + ')' : ''}</div>
+                        <div class="cart-item-price">₱${item.price.toFixed(2)} each</div>
+                    </div>
+                    <div class="quantity-controls">
+                        <button class="quantity-btn" onclick="updateQuantity(${index}, ${item.quantity - 1})">-</button>
+                        <span class="quantity-display">${item.quantity}</span>
+                        <button class="quantity-btn" onclick="updateQuantity(${index}, ${item.quantity + 1})">+</button>
+                    </div>
+                    <div class="text-right">
+                        <div class="cart-item-price font-weight-bold mb-2">₱${itemTotal.toFixed(2)}</div>
+                        <button class="btn btn-danger btn-sm" onclick="removeItem(${index})">
+                            <i class="fas fa-trash"></i> Remove
+                        </button>
+                    </div>
+                `;
+                cartItemsContainer.appendChild(itemElement);
+            });
+
+            cartTotal.textContent = '₱' + total.toFixed(2);
+        }
+
+        function updateQuantity(index, newQuantity) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+            if (newQuantity <= 0) {
+                removeItem(index);
+                return;
+            }
+
+            cart[index].quantity = newQuantity;
+            localStorage.setItem('cart', JSON.stringify(cart));
+            updateCartDisplay();
+        }
+
+        function removeItem(index) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.splice(index, 1);
+            localStorage.setItem('cart', JSON.stringify(cart));
+            updateCartDisplay();
+        }
+
+        function continueShopping() {
+            window.location.href = 'categories.html';
+        }
+
+        function proceedToCheckout() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+            window.location.href = 'checkout.html';
+        }
+
+        function goBack() {
+            window.history.back();
+        }
+
+        // Listen for cart changes
+        window.addEventListener('storage', function(e) {
+            if (e.key === 'cart') {
+                updateCartDisplay();
+            }
+        });
+
+        // Auto-redirect after 120 seconds of inactivity
+        let timeout;
+        function resetTimeout() {
+            clearTimeout(timeout);
+            timeout = setTimeout(() => {
+                window.location.href = 'welcome.html';
+            }, 120000);
+        }
+
+        // Reset timeout on any interaction
+        document.addEventListener('click', resetTimeout);
+        document.addEventListener('touchstart', resetTimeout);
+        document.addEventListener('keydown', resetTimeout);
+
+        // Start timeout
+        resetTimeout();
+    </script>
+</body>
+</html>

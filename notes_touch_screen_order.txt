@@ -1,0 +1,35 @@
+TOUCH SCREEN ORDER NOTES
+========================
+
+UI Text: "Touch the screen to start your order"
+
+Purpose:
+- Welcome message for kiosk interface
+- Instructions for customers to begin ordering process
+- Common UX pattern for touch-based self-service systems
+
+Potential Implementations:
+1. Welcome screen button text
+2. Call-to-action on main interface
+3. Instructional overlay for first-time users
+
+Usage Context:
+- Restaurant kiosk system
+- Self-service ordering terminal
+- Touch-enabled point of sale interface
+
+Design Considerations:
+- Font size should be large and readable
+- High contrast for visibility
+- Touch-friendly button sizing (minimum 44px)
+- Clear visual hierarchy
+
+Accessibility Notes:
+- Ensure text is readable for visually impaired users
+- Consider audio prompts for screen readers
+- Provide alternative input methods if needed
+
+Integration Points:
+- kiosk/welcome.html (main entry point)
+- Could be used in multiple kiosk interface files
+- May need translation for multi-language support

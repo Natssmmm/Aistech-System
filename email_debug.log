@@ -1,0 +1,624 @@
+2025-10-17 11:03:54 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2909930a976sm56619305ad.17 - gsmtp
+
+2025-10-17 11:03:54 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:03:54 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:03:54 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 11:03:54 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 11:03:54 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:03:54 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:03:54 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 11:03:54 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 11:03:54 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:03:55 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 11:03:55 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:03:55 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2909930a976sm56619305ad.17 - gsmtp
+
+2025-10-17 11:03:55 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2909930a976sm56619305ad.17 - gsmtp
+
+2025-10-17 11:03:55 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:03:55 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 11:03:55 [2] SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2909930a976sm56619305ad.17 - gsmtp
+
+2025-10-17 11:03:55 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:04:54 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-29099aba99asm56423875ad.87 - gsmtp
+
+2025-10-17 11:04:54 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:04:54 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:04:54 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 11:04:55 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 11:04:55 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:04:55 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:04:55 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 11:04:55 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 11:04:55 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:04:55 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 11:04:55 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:04:55 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-29099aba99asm56423875ad.87 - gsmtp
+
+2025-10-17 11:04:55 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-29099aba99asm56423875ad.87 - gsmtp
+
+2025-10-17 11:04:55 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:04:55 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 11:04:56 [2] SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-29099aba99asm56423875ad.87 - gsmtp
+
+2025-10-17 11:04:56 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:11:04 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 41be03b00d2f7-b6a228a5b91sm5334018a12.15 - gsmtp
+
+2025-10-17 11:11:04 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:11:04 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:11:04 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 11:11:04 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 11:11:04 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:11:04 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:11:04 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 11:11:04 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 11:11:04 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:11:05 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 11:11:05 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:11:05 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b6a228a5b91sm5334018a12.15 - gsmtp
+
+2025-10-17 11:11:05 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b6a228a5b91sm5334018a12.15 - gsmtp
+
+2025-10-17 11:11:05 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:11:05 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 11:11:05 [2] SERVER -> CLIENT: 221 2.0.0 closing connection 41be03b00d2f7-b6a228a5b91sm5334018a12.15 - gsmtp
+
+2025-10-17 11:11:05 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:17:39 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 41be03b00d2f7-b6a22b7957asm5392276a12.26 - gsmtp
+
+2025-10-17 11:17:39 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:17:39 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:17:39 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 11:17:40 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 11:17:40 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:17:40 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:17:40 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 11:17:40 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 11:17:40 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:17:40 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 11:17:40 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:17:40 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b6a22b7957asm5392276a12.26 - gsmtp
+
+2025-10-17 11:17:40 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b6a22b7957asm5392276a12.26 - gsmtp
+
+2025-10-17 11:17:40 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:17:40 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 11:17:41 [2] SERVER -> CLIENT: 221 2.0.0 closing connection 41be03b00d2f7-b6a22b7957asm5392276a12.26 - gsmtp
+
+2025-10-17 11:17:41 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:23:13 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 98e67ed59e1d1-33bd7b3dad4sm2209393a91.16 - gsmtp
+
+2025-10-17 11:23:13 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:23:13 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:23:13 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 11:23:14 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 11:23:14 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:23:14 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:23:14 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 11:23:14 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 11:23:14 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:23:14 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 11:23:14 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:23:14 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-33bd7b3dad4sm2209393a91.16 - gsmtp
+
+2025-10-17 11:23:14 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-33bd7b3dad4sm2209393a91.16 - gsmtp
+
+2025-10-17 11:23:14 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:23:14 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 11:23:15 [2] SERVER -> CLIENT: 221 2.0.0 closing connection 98e67ed59e1d1-33bd7b3dad4sm2209393a91.16 - gsmtp
+
+2025-10-17 11:23:15 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:28:02 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 41be03b00d2f7-b6a22887961sm5361297a12.7 - gsmtp
+
+2025-10-17 11:28:02 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:28:02 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:28:02 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 11:28:02 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 11:28:02 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:28:02 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:28:02 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 11:28:02 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 11:28:02 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:28:02 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 11:28:02 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:28:03 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b6a22887961sm5361297a12.7 - gsmtp
+
+2025-10-17 11:28:03 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b6a22887961sm5361297a12.7 - gsmtp
+
+2025-10-17 11:28:03 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:28:03 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 11:28:03 [2] SERVER -> CLIENT: 221 2.0.0 closing connection 41be03b00d2f7-b6a22887961sm5361297a12.7 - gsmtp
+
+2025-10-17 11:28:03 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:39:21 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d2e1a72fcca58-7992dc86a93sm25103629b3a.75 - gsmtp
+
+2025-10-17 11:39:21 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:39:22 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:39:22 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 11:39:22 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 11:39:22 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:39:22 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:39:22 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 11:39:22 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 11:39:22 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:39:22 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 11:39:22 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:39:23 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7992dc86a93sm25103629b3a.75 - gsmtp
+
+2025-10-17 11:39:23 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7992dc86a93sm25103629b3a.75 - gsmtp
+
+2025-10-17 11:39:23 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:39:23 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 11:39:23 [2] SERVER -> CLIENT: 221 2.0.0 closing connection d2e1a72fcca58-7992dc86a93sm25103629b3a.75 - gsmtp
+
+2025-10-17 11:39:23 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:43:10 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-29099aab735sm58241115ad.77 - gsmtp
+
+2025-10-17 11:43:10 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:43:10 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:43:10 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 11:43:10 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 11:43:10 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:43:11 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:43:11 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 11:43:11 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 11:43:11 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:43:11 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 11:43:11 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:43:11 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-29099aab735sm58241115ad.77 - gsmtp
+
+2025-10-17 11:43:11 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-29099aab735sm58241115ad.77 - gsmtp
+
+2025-10-17 11:43:11 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:43:11 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 11:43:11 [2] SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-29099aab735sm58241115ad.77 - gsmtp
+
+2025-10-17 11:43:11 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:47:10 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 98e67ed59e1d1-33bb6298651sm4923281a91.0 - gsmtp
+
+2025-10-17 11:47:10 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:47:10 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:47:10 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 11:47:10 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 11:47:10 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 11:47:10 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 11:47:10 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 11:47:10 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 11:47:10 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:47:11 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 11:47:11 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 11:47:11 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-33bb6298651sm4923281a91.0 - gsmtp
+
+2025-10-17 11:47:11 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-33bb6298651sm4923281a91.0 - gsmtp
+
+2025-10-17 11:47:11 [2] SMTP Error: Could not authenticate.
+2025-10-17 11:47:11 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 11:47:11 [2] SERVER -> CLIENT: 221 2.0.0 closing connection 98e67ed59e1d1-33bb6298651sm4923281a91.0 - gsmtp
+
+2025-10-17 11:47:11 [2] SMTP Error: Could not authenticate.
+2025-10-17 12:03:37 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-290ad0004e1sm50460195ad.7 - gsmtp
+
+2025-10-17 12:03:37 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 12:03:37 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 12:03:37 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 12:03:37 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 12:03:37 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 12:03:38 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 12:03:38 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 12:03:38 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 12:03:38 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 12:03:38 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 12:03:38 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 12:03:38 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-290ad0004e1sm50460195ad.7 - gsmtp
+
+2025-10-17 12:03:38 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-290ad0004e1sm50460195ad.7 - gsmtp
+
+2025-10-17 12:03:38 [2] SMTP Error: Could not authenticate.
+2025-10-17 12:03:38 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 12:03:38 [2] SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-290ad0004e1sm50460195ad.7 - gsmtp
+
+2025-10-17 12:03:38 [2] SMTP Error: Could not authenticate.
+2025-10-17 12:29:24 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d2e1a72fcca58-7992d09ace5sm25432245b3a.53 - gsmtp
+
+2025-10-17 12:29:24 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 12:29:25 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 12:29:25 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 12:29:25 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 12:29:25 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 12:29:25 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 12:29:25 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 12:29:25 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 12:29:25 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 12:29:26 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 12:29:26 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 12:29:26 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7992d09ace5sm25432245b3a.53 - gsmtp
+
+2025-10-17 12:29:26 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7992d09ace5sm25432245b3a.53 - gsmtp
+
+2025-10-17 12:29:26 [2] SMTP Error: Could not authenticate.
+2025-10-17 12:29:26 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 12:29:26 [2] SERVER -> CLIENT: 221 2.0.0 closing connection d2e1a72fcca58-7992d09ace5sm25432245b3a.53 - gsmtp
+
+2025-10-17 12:29:26 [2] SMTP Error: Could not authenticate.
+2025-10-17 12:57:39 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d2e1a72fcca58-7992b06075fsm25918540b3a.17 - gsmtp
+
+2025-10-17 12:57:39 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 12:57:39 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 12:57:39 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 12:57:40 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 12:57:40 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 12:57:40 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 12:57:40 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 12:57:40 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 12:57:40 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 12:57:40 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 12:57:40 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 12:57:40 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7992b06075fsm25918540b3a.17 - gsmtp
+
+2025-10-17 12:57:40 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7992b06075fsm25918540b3a.17 - gsmtp
+
+2025-10-17 12:57:40 [2] SMTP Error: Could not authenticate.
+2025-10-17 12:57:40 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 12:57:41 [2] SERVER -> CLIENT: 221 2.0.0 closing connection d2e1a72fcca58-7992b06075fsm25918540b3a.17 - gsmtp
+
+2025-10-17 12:57:41 [2] SMTP Error: Could not authenticate.
+2025-10-17 13:03:51 [2] SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d2e1a72fcca58-7992d09d6easm25552371b3a.51 - gsmtp
+
+2025-10-17 13:03:51 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 13:03:51 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 13:03:51 [1] CLIENT -> SERVER: STARTTLS
+
+2025-10-17 13:03:52 [2] SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+2025-10-17 13:03:52 [1] CLIENT -> SERVER: EHLO localhost
+
+2025-10-17 13:03:52 [2] SERVER -> CLIENT: 250-smtp.gmail.com at your service, [136.158.40.78]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2025-10-17 13:03:52 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-17 13:03:52 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-17 13:03:52 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 13:03:52 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-17 13:03:52 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-17 13:03:53 [2] SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7992d09d6easm25552371b3a.51 - gsmtp
+
+2025-10-17 13:03:53 [1] SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7992d09d6easm25552371b3a.51 - gsmtp
+
+2025-10-17 13:03:53 [2] SMTP Error: Could not authenticate.
+2025-10-17 13:03:53 [1] CLIENT -> SERVER: QUIT
+
+2025-10-17 13:03:53 [2] SERVER -> CLIENT: 221 2.0.0 closing connection d2e1a72fcca58-7992d09d6easm25552371b3a.51 - gsmtp
+
+2025-10-17 13:03:53 [2] SMTP Error: Could not authenticate.

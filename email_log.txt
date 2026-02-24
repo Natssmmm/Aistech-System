@@ -1,0 +1,165 @@
+2025-10-17 10:30:08 - OTP Email to mharcangelo01@gmail.com: ALL METHODS FAILED
+2025-10-17 10:30:20 - OTP Email to jamescorresparas9@gmail.com: ALL METHODS FAILED
+2025-10-17 10:31:31 - OTP Email to jamescorresparas9@gmail.com: ALL METHODS FAILED
+2025-10-17 10:34:06 - OTP Email to jamescorresparas9@gmail.com: ALL METHODS FAILED
+2025-10-17 10:34:20 - OTP Email to mharcangelo01@gmail.com: ALL METHODS FAILED
+2025-10-17 10:36:26 - PHP mail() OTP to nathaniel052704@gmail.com: FAILED
+2025-10-17 10:36:36 - OTP Email to nathaniel052704@gmail.com: ALL METHODS FAILED
+2025-10-17 10:42:50 - PHP mail() OTP to jamescorresparas9@gmail.com: FAILED
+2025-10-17 10:43:00 - OTP Email to jamescorresparas9@gmail.com: FAILED - Using fallback
+2025-10-17 10:48:54 - PHP mail() OTP to mharcangelo01@gmail.com: FAILED
+2025-10-17 10:49:03 - OTP Email to mharcangelo01@gmail.com: FAILED - Using fallback
+2025-10-17 10:51:45 - PHP mail() OTP to mharcangelo01@gmail.com: FAILED
+2025-10-17 10:51:55 - OTP Email to mharcangelo01@gmail.com: FAILED - Using fallback
+2025-10-17 10:55:56 - PHP mail() OTP to jamescorresparas9@gmail.com: FAILED
+2025-10-17 10:55:57 - PHPMailer OTP to jamescorresparas9@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 10:56:05 - OTP Email to jamescorresparas9@gmail.com: FAILED - Using fallback
+2025-10-17 11:00:25 - PHPMailer OTP to nathaniel052704@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 11:00:28 - PHP mail() OTP to nathaniel052704@gmail.com: FAILED
+2025-10-17 11:00:36 - OTP Email to nathaniel052704@gmail.com: FAILED - No method worked
+2025-10-17 11:03:55 - PHPMailer OTP to jamescorresparas9@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 11:03:58 - PHP mail() OTP to jamescorresparas9@gmail.com: FAILED
+2025-10-17 11:04:06 - OTP Email to jamescorresparas9@gmail.com: FAILED - No method worked
+2025-10-17 11:04:56 - PHPMailer OTP to mharcangelo01@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 11:04:58 - PHP mail() OTP to mharcangelo01@gmail.com: FAILED
+2025-10-17 11:05:08 - OTP Email to mharcangelo01@gmail.com: FAILED - No method worked
+2025-10-17 11:11:05 - PHPMailer OTP to nathaniel052704@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 11:11:07 - PHP mail() OTP to nathaniel052704@gmail.com: FAILED
+2025-10-17 11:11:16 - OTP Email to nathaniel052704@gmail.com: FAILED - No method worked
+2025-10-17 11:17:41 - PHPMailer OTP to mharcangelo01@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 11:17:43 - PHP mail() OTP to mharcangelo01@gmail.com: FAILED
+2025-10-17 11:17:54 - OTP Email to mharcangelo01@gmail.com: SUCCESS
+2025-10-17 11:23:15 - PHPMailer OTP to mharcangelo01@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 11:23:17 - PHP mail() OTP to mharcangelo01@gmail.com: FAILED
+2025-10-17 11:23:28 - Django-style OTP execution: DJANGO_FAILED: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7992d99241csm24740636b3a.71 - gsmtp')
+
+2025-10-17 11:23:28 - OTP Email to mharcangelo01@gmail.com: FAILED - Using direct display fallback
+2025-10-17 11:28:03 - PHPMailer OTP to jamescorresparas9@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 11:28:05 - PHP mail() OTP to jamescorresparas9@gmail.com: FAILED
+2025-10-17 11:28:15 - Django-style OTP execution: DJANGO_FAILED: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7a1394139c8sm9916793b3a.18 - gsmtp')
+
+2025-10-17 11:28:15 - OTP Email to jamescorresparas9@gmail.com: FAILED - Using direct display fallback
+2025-10-17 11:39:23 - PHPMailer OTP to nathaniel052704@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 11:39:25 - PHP mail() OTP to nathaniel052704@gmail.com: FAILED
+2025-10-17 11:39:35 - Django-style OTP execution: DJANGO_FAILED: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-33bb66bab42sm4919983a91.17 - gsmtp')
+
+2025-10-17 11:39:36 - Curl OTP attempt to nathaniel052704@gmail.com: HTTP 401
+2025-10-17 11:39:36 - SMTP Command: EHLO localhost
+2025-10-17 11:39:36 - SMTP Command: STARTTLS
+2025-10-17 11:39:36 - SMTP Command: EHLO localhost
+2025-10-17 11:39:36 - SMTP Command: AUTH LOGIN
+2025-10-17 11:39:36 - Direct SMTP OTP to nathaniel052704@gmail.com: FAILED
+2025-10-17 11:39:36 - OTP Email to nathaniel052704@gmail.com: FAILED - All methods failed, using fallback
+2025-10-17 11:43:11 - PHPMailer OTP to jamescorresparas9@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 11:43:14 - PHP mail() OTP to jamescorresparas9@gmail.com: FAILED
+2025-10-17 11:43:25 - Django-style OTP execution: DJANGO_FAILED: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b6a31e443e9sm3842027a12.16 - gsmtp')
+
+2025-10-17 11:43:25 - Curl OTP attempt to jamescorresparas9@gmail.com: HTTP 401
+2025-10-17 11:43:25 - SMTP Command: EHLO localhost
+2025-10-17 11:43:26 - SMTP Command: STARTTLS
+2025-10-17 11:43:26 - SMTP Command: EHLO localhost
+2025-10-17 11:43:26 - SMTP Command: AUTH LOGIN
+2025-10-17 11:43:26 - Direct SMTP OTP to jamescorresparas9@gmail.com: FAILED
+2025-10-17 11:43:26 - OTP Email to jamescorresparas9@gmail.com: FAILED - All methods failed, using fallback
+2025-10-17 11:47:11 - PHPMailer OTP to mharcangelo01@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 11:47:14 - PHP mail() OTP to mharcangelo01@gmail.com: FAILED
+2025-10-17 11:47:24 - Django-style OTP execution: DJANGO_FAILED: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-29099a7de2fsm57882055ad.58 - gsmtp')
+
+2025-10-17 11:47:24 - Curl OTP attempt to mharcangelo01@gmail.com: HTTP 401
+2025-10-17 11:47:24 - SMTP Command: EHLO localhost
+2025-10-17 11:47:25 - SMTP Command: STARTTLS
+2025-10-17 11:47:25 - SMTP Command: EHLO localhost
+2025-10-17 11:47:25 - SMTP Command: AUTH LOGIN
+2025-10-17 11:47:25 - Direct SMTP OTP to mharcangelo01@gmail.com: FAILED
+2025-10-17 11:47:25 - SendGrid OTP attempt to mharcangelo01@gmail.com: HTTP 401
+2025-10-17 11:47:25 - OTP Email to mharcangelo01@gmail.com: FAILED - All methods failed, using fallback
+2025-10-17 12:03:36 - Python Dedicated OTP execution: python: can't open file 'C:\\xampp\\htdocs\\AISTECH SYSTEM\\admin\\includes\\otp_email.py': [Errno 2] No such file or directory
+
+2025-10-17 12:03:38 - PHPMailer OTP to jamescorresparas9@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 12:03:41 - PHP mail() OTP to jamescorresparas9@gmail.com: FAILED
+2025-10-17 12:04:11 - Django-style OTP execution: DJANGO_FAILED: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b6a22ba7693sm5600095a12.31 - gsmtp')
+
+2025-10-17 12:04:11 - Curl OTP attempt to jamescorresparas9@gmail.com: HTTP 401
+2025-10-17 12:04:11 - SMTP Command: EHLO localhost
+2025-10-17 12:04:12 - SMTP Command: STARTTLS
+2025-10-17 12:04:12 - SMTP Command: EHLO localhost
+2025-10-17 12:04:12 - SMTP Command: AUTH LOGIN
+2025-10-17 12:04:12 - Direct SMTP OTP to jamescorresparas9@gmail.com: FAILED
+2025-10-17 12:04:13 - SendGrid OTP attempt to jamescorresparas9@gmail.com: HTTP 401
+2025-10-17 12:04:13 - OTP Email to jamescorresparas9@gmail.com: FAILED - All methods failed, using fallback
+2025-10-17 12:29:24 - Python Dedicated Reset execution: python: can't open file 'C:\\xampp\\htdocs\\AISTECH SYSTEM\\admin\\includes\\reset_email.py': [Errno 2] No such file or directory
+
+2025-10-17 12:29:26 - PHPMailer OTP to jamescorresparas9@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 12:29:29 - PHP mail() Password Reset to jamescorresparas9@gmail.com: FAILED
+2025-10-17 12:29:35 - PHPMailer Password Reset to jamescorresparas9@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 12:29:37 - Password Reset Email to jamescorresparas9@gmail.com: FAILED - No method worked
+2025-10-17 18:57:39,002 - PYTHON OTP - ERROR - Failed to send OTP email to majorsubjectsession@gmail.com: (535, b'5.7.3 Authentication unsuccessful [SG2PR03CA0100.apcprd03.prod.outlook.com 2025-10-17T10:57:38.080Z 08DE0C58586C036F]')
+2025-10-17 12:57:39 - Python OTP script execution: FAILED - Output: FAILED: Failed to send OTP email to majorsubjectsession@gmail.com: (535, b'5.7.3 Authentication unsuccessful [SG2PR03CA0100.apcprd03.prod.outlook.com 2025-10-17T10:57:38.080Z 08DE0C58586C036F]')
+
+2025-10-17 12:57:41 - PHPMailer OTP to majorsubjectsession@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 12:57:43 - PHP mail() OTP to majorsubjectsession@gmail.com: FAILED
+2025-10-17 12:57:55 - Django-style OTP execution: DJANGO_FAILED: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-29099a7afcbsm60318435ad.76 - gsmtp')
+
+2025-10-17 12:57:56 - Curl OTP attempt to majorsubjectsession@gmail.com: HTTP 401
+2025-10-17 12:57:56 - SMTP Command: EHLO localhost
+2025-10-17 12:57:57 - SMTP Command: STARTTLS
+2025-10-17 12:57:57 - SMTP Command: EHLO localhost
+2025-10-17 12:57:57 - SMTP Command: AUTH LOGIN
+2025-10-17 12:57:57 - Direct SMTP OTP to majorsubjectsession@gmail.com: FAILED
+2025-10-17 12:57:57 - SendGrid OTP attempt to majorsubjectsession@gmail.com: HTTP 401
+2025-10-17 12:57:57 - OTP Email to majorsubjectsession@gmail.com: FAILED - All methods failed, using fallback
+2025-10-17 19:03:50,953 - PYTHON OTP - ERROR - Failed to send OTP email to jamescorresparas9@gmail.com: (535, b'5.7.3 Authentication unsuccessful [SG2PR06CA0215.apcprd06.prod.outlook.com 2025-10-17T11:03:50.009Z 08DE0CD7A550DDC1]')
+2025-10-17 13:03:50 - Python OTP script execution: FAILED - Output: FAILED: Failed to send OTP email to jamescorresparas9@gmail.com: (535, b'5.7.3 Authentication unsuccessful [SG2PR06CA0215.apcprd06.prod.outlook.com 2025-10-17T11:03:50.009Z 08DE0CD7A550DDC1]')
+
+2025-10-17 13:03:53 - PHPMailer OTP to jamescorresparas9@gmail.com: FAILED - SMTP Error: Could not authenticate.
+2025-10-17 13:03:57 - PHP mail() OTP to jamescorresparas9@gmail.com: FAILED
+2025-10-17 13:04:08 - Django-style OTP execution: DJANGO_FAILED: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-29099a7cec6sm60499735ad.55 - gsmtp')
+
+2025-10-17 13:04:08 - Curl OTP attempt to jamescorresparas9@gmail.com: HTTP 401
+2025-10-17 13:04:08 - SMTP Command: EHLO localhost
+2025-10-17 13:04:09 - SMTP Command: STARTTLS
+2025-10-17 13:04:09 - SMTP Command: EHLO localhost
+2025-10-17 13:04:09 - SMTP Command: AUTH LOGIN
+2025-10-17 13:04:09 - Direct SMTP OTP to jamescorresparas9@gmail.com: FAILED
+2025-10-17 13:04:09 - SendGrid OTP attempt to jamescorresparas9@gmail.com: HTTP 401
+2025-10-17 13:04:09 - OTP Email to jamescorresparas9@gmail.com: FAILED - All methods failed, using fallback
+2025-10-17 19:28:21,939 - PYTHON OTP - INFO - OTP email sent successfully to nathaniel052704@gmail.com
+2025-10-17 13:28:21 - Python OTP script execution: SUCCESS - Output: SUCCESS
+
+2025-10-17 13:28:21 - OTP Email to nathaniel052704@gmail.com: SUCCESS
+2025-10-17 19:35:48,884 - PYTHON OTP - INFO - OTP email sent successfully to jamescorresparas9@gmail.com
+2025-10-17 13:35:48 - Python OTP script execution: SUCCESS - Output: SUCCESS
+
+2025-10-17 13:35:48 - OTP Email to jamescorresparas9@gmail.com: SUCCESS
+2025-10-17 20:49:28,556 - PYTHON OTP - INFO - OTP email sent successfully to mharcangelo01@gmail.com
+2025-10-17 14:49:28 - Python OTP script execution: SUCCESS - Output: SUCCESS
+
+2025-10-17 14:49:28 - OTP Email to mharcangelo01@gmail.com: SUCCESS
+2025-10-18 11:06:43,635 - PYTHON OTP - INFO - OTP email sent successfully to jamescorresparas9@gmail.com
+2025-10-18 05:06:43 - Python OTP script execution: SUCCESS - Output: SUCCESS
+
+2025-10-18 05:06:43 - OTP Email to jamescorresparas9@gmail.com: SUCCESS
+2025-10-18 11:40:48,656 - PYTHON OTP - INFO - OTP email sent successfully to justinmoran673@gmail.com
+2025-10-18 05:40:48 - Python OTP script execution: SUCCESS - Output: SUCCESS
+
+2025-10-18 05:40:48 - OTP Email to justinmoran673@gmail.com: SUCCESS
+2025-10-18 14:23:05,081 - PYTHON OTP - INFO - OTP email sent successfully to mharcangelo01@gmail.com
+2025-10-18 08:23:05 - Python OTP script execution: SUCCESS - Output: SUCCESS
+
+2025-10-18 08:23:05 - OTP Email to mharcangelo01@gmail.com: SUCCESS
+2025-10-18 14:31:56,644 - PYTHON OTP - INFO - OTP email sent successfully to nathaniel052704@gmail.com
+2025-10-18 08:31:56 - Python OTP script execution: SUCCESS - Output: SUCCESS
+
+2025-10-18 08:31:56 - OTP Email to nathaniel052704@gmail.com: SUCCESS
+2025-10-18 23:23:57,529 - PYTHON OTP - INFO - OTP email sent successfully to mharcangelo01@gmail.com
+2025-10-18 17:23:57 - Python OTP script execution: SUCCESS - Output: SUCCESS
+
+2025-10-18 17:23:57 - OTP Email to mharcangelo01@gmail.com: SUCCESS
+2025-10-26 17:34:00,939 - PYTHON OTP - INFO - OTP email sent successfully to reesemanuba09@gmail.com
+2025-10-26 10:34:01 - Python OTP script execution: SUCCESS - Output: SUCCESS
+
+2025-10-26 10:34:01 - OTP Email to reesemanuba09@gmail.com: SUCCESS
+2025-10-27 22:37:39,475 - PYTHON OTP - INFO - OTP email sent successfully to ferrysrestobar@gmail.com
+2025-10-27 15:37:39 - Python OTP script execution: SUCCESS - Output: SUCCESS
+
+2025-10-27 15:37:39 - OTP Email to ferrysrestobar@gmail.com: SUCCESS

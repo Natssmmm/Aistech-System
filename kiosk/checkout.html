@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Ferrys Restobar</title>
+    <link rel="stylesheet" href="../assets/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Header -->
+            <div class="col-12 bg-primary text-white p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h3 class="mb-0">Ferrys Restobar - Checkout</h3>
+                </div>
+            </div>
+
+            <!-- Checkout Content -->
+            <div class="col-12">
+                <div class="row">
+                    <!-- Order Summary -->
+                    <div class="col-md-8">
+                        <div class="admin-card">
+                            <h4>Order Summary</h4>
+                            <div id="order-summary">
+                                <!-- Order items will be loaded here -->
+                            </div>
+                            <hr>
+                            <div class="text-right">
+                                <h4>Total: <span id="checkout-total">₱0.00</span></h4>
+                            </div>
+                        </div>
+
+                        <!-- Table Selection (available for all order types) -->
+                         <div id="table-selection" class="admin-card" style="display: none;">
+                             <h4>Select Your Table <small class="text-muted">(Optional for Take Out)</small></h4>
+                             <div id="tables-container" class="row">
+                                 <!-- Tables will be loaded here -->
+                             </div>
+                         </div>
+                    </div>
+
+                    <!-- Payment Method -->
+                    <div class="col-md-4">
+                        <div class="admin-card">
+                            <h4>Payment Method</h4>
+                            <div class="payment-options">
+                                <button class="btn btn-success btn-block mb-3" onclick="selectPayment('cash')">
+                                    <h5><img src="../assets/ads/CASH.jpg" alt="Cash" style="width: 24px; height: 24px; margin-right: 8px; vertical-align: middle;">Cash</h5>
+                                    <p>Pay at the counter</p>
+                                </button>
+                                <button class="btn btn-info btn-block" onclick="selectPayment('gcash')">
+                                    <h5><img src="../assets/ads/GCASH.jpg" alt="GCash" style="width: 24px; height: 24px; margin-right: 8px; vertical-align: middle;">GCash</h5>
+                                    <p>Pay with QR code</p>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Payment Details -->
+                        <div id="payment-details" class="admin-card" style="display: none;">
+                            <!-- Payment details will be shown here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="col-12 text-center p-3 bg-light">
+                <button class="btn btn-secondary mr-3" onclick="goBack()">
+                    Back to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/jquery.min.js"></script>
+    <script src="../assets/bootstrap.min.js"></script>
+    <script src="../assets/script.js"></script>
+    <script>
+        let selectedPayment = null;
+        let selectedTable = null;
+        const orderType = localStorage.getItem('orderType') || 'dine_in';
+
+        // Select table function
+        function selectTable(tableId, tableNumber, element) {
+            document.querySelectorAll('.table-item').forEach(item => {
+                item.classList.remove('selected');
+            });
+
+            element.classList.add('selected');
+
+            // Store selected table
+            selectedTable = { id: tableId, number: tableNumber };
+            localStorage.setItem('selectedTable', JSON.stringify(selectedTable));
+        }
+
+        // Initialize checkout
+        initializeCheckout();
+
+        function initializeCheckout() {
+            displayOrderSummary();
+
+            // Show table selection for all order types (both dine-in and take-out can select tables)
+            document.getElementById('table-selection').style.display = 'block';
+            loadTables();
+        }
+
+        function displayOrderSummary() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const orderSummary = document.getElementById('order-summary');
+            const checkoutTotal = document.getElementById('checkout-total');
+
+            orderSummary.innerHTML = '';
+            let total = 0;
+
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+
+                const itemElement = document.createElement('div');
+                itemElement.className = 'd-flex justify-content-between align-items-center mb-3';
+                itemElement.innerHTML = `
+                    <div>
+                        <h6 class="mb-1">${item.name} ${item.size !== 'regular' ? '(' + item.size + ')' : ''}</h6>
+                        <small class="text-muted">₱${item.price.toFixed(2)} x ${item.quantity}</small>
+                    </div>
+                    <div class="font-weight-bold">₱${itemTotal.toFixed(2)}</div>
+                `;
+                orderSummary.appendChild(itemElement);
+            });
+
+            checkoutTotal.textContent = '₱' + total.toFixed(2);
+        }
+
+        function selectPayment(method) {
+            selectedPayment = method;
+            const paymentDetails = document.getElementById('payment-details');
+
+            if (method === 'cash') {
+                paymentDetails.style.display = 'block';
+                paymentDetails.innerHTML = `
+                    <h5>Cash Payment</h5>
+                    <p>Please proceed to the counter to pay for your order.</p>
+                    <p>A receipt will be printed for you.</p>
+                    <button class="btn btn-success btn-block" onclick="confirmCashPayment()">Confirm Order</button>
+                `;
+            } else if (method === 'gcash') {
+                paymentDetails.style.display = 'block';
+                const total = calculateTotal();
+                paymentDetails.innerHTML = `
+                    <h5>GCash Payment</h5>
+                    <div id="qr-code"></div>
+                    <button class="btn btn-success btn-block" onclick="confirmGCashPayment()">I've Paid via GCash</button>
+                `;
+                generateGCashQR(total);
+            }
+
+            // Highlight selected payment method
+            document.querySelectorAll('.payment-options .btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.closest('.btn').classList.add('active');
+        }
+
+        function calculateTotal() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            return cart.reduce((total, item) => total + (item.price * item.quantity), 0);
+        }
+
+        async function confirmCashPayment() {
+            // Table selection is optional for take-out orders
+            if (orderType === 'dine_in' && !selectedTable) {
+                alert('Please select a table first.');
+                return;
+            }
+
+            const orderData = {
+                orderType: orderType,
+                tableId: selectedTable ? selectedTable.id : null,
+                paymentMethod: 'cash',
+                items: JSON.parse(localStorage.getItem('cart')) || [],
+                total: calculateTotal()
+            };
+
+            try {
+                const response = await submitOrder(orderData);
+                if (response.success) {
+                    // Print receipt
+                    printReceipt({
+                        id: response.order_id,
+                        items: orderData.items,
+                        total: orderData.total,
+                        tableNumber: selectedTable ? selectedTable.number : null
+                    });
+
+                    // Clear cart
+                    localStorage.removeItem('cart');
+                    localStorage.removeItem('orderType');
+                    localStorage.removeItem('selectedTable');
+
+                    // Open thank you page in new tab
+                    window.open('thank_you.html', '_blank');
+                } else {
+                    alert('Error processing order. Please try again.');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('Error processing order. Please try again.');
+            }
+        }
+
+        async function confirmGCashPayment() {
+            // Table selection is optional for take-out orders
+            if (orderType === 'dine_in' && !selectedTable) {
+                alert('Please select a table first.');
+                return;
+            }
+
+            const orderData = {
+                orderType: orderType,
+                tableId: selectedTable ? selectedTable.id : null,
+                paymentMethod: 'gcash',
+                paymentStatus: 'pending', // Will be confirmed by admin
+                items: JSON.parse(localStorage.getItem('cart')) || [],
+                total: calculateTotal()
+            };
+
+            try {
+                const response = await submitOrder(orderData);
+                if (response.success) {
+                    // Clear cart
+                    localStorage.removeItem('cart');
+                    localStorage.removeItem('orderType');
+                    localStorage.removeItem('selectedTable');
+
+                    // Open thank you page in new tab
+                    window.open('thank_you.html', '_blank');
+                } else {
+                    alert('Error processing order. Please try again.');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('Error processing order. Please try again.');
+            }
+        }
+
+        function goBack() {
+            window.location.href = 'cart.html';
+        }
+
+        // Auto-redirect after 180 seconds of inactivity
+        let timeout;
+        function resetTimeout() {
+            clearTimeout(timeout);
+            timeout = setTimeout(() => {
+                window.location.href = 'welcome.html';
+            }, 180000);
+        }
+
+        // Reset timeout on any interaction
+        document.addEventListener('click', resetTimeout);
+        document.addEventListener('touchstart', resetTimeout);
+        document.addEventListener('keydown', resetTimeout);
+
+        // Start timeout
+        resetTimeout();
+    </script>
+</body>
+</html>
